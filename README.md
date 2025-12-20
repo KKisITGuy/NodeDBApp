@@ -1,7 +1,7 @@
 # Simple Node.js + Express + MySQL 
 
 ## Folder Structure
-
+```
 mybiz-crud/  
 ├─ README.md  
 ├─ schema.sql  
@@ -9,7 +9,7 @@ mybiz-crud/
 │  ├─ server.js  
 │  ├─ db.js  
 │  └─ routes/  
-│     └─ customers.js  
+│    └─ customers.js  
 └─ public/  
    ├─ css/  
    │  └─ styles.css  
@@ -23,6 +23,7 @@ mybiz-crud/
       ├─ add.js  
       ├─ view.js  
       └─ edit.js  
+```
 
 ## Prerequisites
 
@@ -67,7 +68,7 @@ mybiz-crud/
 - Add/View/Edit are separate pages with consistent layout.
 - **Cancel** on all forms returns to the previous page.
 - **View** page has no Edit.
-- The `db/init.sql` script **drops and recreates** the database to allow re-running for recovery.
+- The `schema.sql` script **drops and recreates** the database to allow re-running for recovery.
 
 ## API (internal)
 
