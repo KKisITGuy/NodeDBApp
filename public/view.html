@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>View Customer - MyBiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="header">
+        <h2>View Customer</h2>
+      </div>
+
+      <div class="form-grid">
+        <label for="customerid">Customer ID</label>
+        <input id="customerid" type="text" disabled />
+
+        <label for="fullname">Full Name</label>
+        <input id="fullname" type="text" disabled />
+
+        <label for="addressline">Address</label>
+        <input id="addressline" type="text" disabled />
+
+        <label for="emailaddress">Email</label>
+        <input id="emailaddress" type="email" disabled />
+
+        <label for="mobilephoneno">Mobile Phone</label>
+        <input id="mobilephoneno" type="text" disabled />
+
+        <label for="birthdate">Birthdate</label>
+        <input id="birthdate" type="date" disabled />
+      </div>
+
+      <div class="footer-actions">
+        <button type="button" class="btn" onclick="history.back()">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/common.js"></script>
+  <script src="./js/view.js"></script>
+</body>
+</html>

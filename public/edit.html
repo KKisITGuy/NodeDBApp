@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Edit Customer - MyBiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="header">
+        <h2>Edit Customer</h2>
+      </div>
+
+      <form id="form">
+        <div class="form-grid">
+          <label for="customerid">Customer ID</label>
+          <input id="customerid" type="text" disabled />
+
+          <label for="fullname">Full Name</label>
+          <input id="fullname" type="text" />
+
+          <label for="addressline">Address</label>
+          <input id="addressline" type="text" />
+
+          <label for="emailaddress">Email</label>
+          <input id="emailaddress" type="email" />
+
+          <label for="mobilephoneno">Mobile Phone</label>
+          <input id="mobilephoneno" type="text" />
+
+          <label for="birthdate">Birthdate</label>
+          <input id="birthdate" type="date" />
+        </div>
+
+        <div class="footer-actions">
+          <button type="submit" class="btn primary">Save</button>
+          <button type="button" class="btn" onclick="history.back()">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./js/common.js"></script>
+  <script src="./js/edit.js"></script>
+</body>
+</html>

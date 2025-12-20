@@ -1,0 +1,92 @@
+
+:root{
+  --bg:#f8fafc;
+  --card:#ffffff;
+  --text:#1f2937;
+  --muted:#6b7280;
+  --primary:#2563eb;
+  --primary-contrast:#ffffff;
+  --danger:#dc2626;
+  --border:#e5e7eb;
+}
+
+*{ box-sizing: border-box; }
+html, body {
+  margin:0; padding:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+.header {
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  margin-bottom:16px;
+}
+h1,h2{ margin:0; font-size: 1.4rem; }
+.actions { display:flex; gap:8px; }
+.btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.btn.primary{
+  background: var(--primary);
+  color: var(--primary-contrast);
+  border-color: var(--primary);
+}
+.btn.danger{
+  background: var(--danger);
+  color: #fff;
+  border-color: var(--danger);
+}
+.btn:disabled{ opacity:0.6; cursor:not-allowed; }
+
+.table {
+  width:100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+.table th, .table td {
+  border-bottom: 1px solid var(--border);
+  padding: 10px 8px;
+  text-align: left;
+  vertical-align: middle;
+}
+.table th { color: var(--muted); font-weight:600; }
+.table tr:hover td { background: #f3f4f6; }
+
+.form-grid {
+  display:grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 10px 14px;
+  margin-top: 10px;
+}
+label { color: var(--muted); font-weight: 600; align-self: center; }
+input[type="text"], input[type="email"], input[type="date"] {
+  width:100%;
+  padding:10px;
+  border:1px solid var(--border);
+  border-radius:8px;
+  background:#fff;
+}
+.footer-actions{
+  display:flex; gap:10px; margin-top:16px;
+}
+.note { color: var(--muted); font-size: 0.9rem; margin-top:4px; }
