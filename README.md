@@ -2,27 +2,27 @@
 
 ## Folder Structure
 
-mybiz-crud/
-├─ README.md
-├─ schema.sql
-├─ src/
-│  ├─ server.js
-│  ├─ db.js
-│  └─ routes/
-│     └─ customers.js
-└─ public/
-   ├─ css/
-   │  └─ styles.css
-   ├─ index.html
-   ├─ add.html
-   ├─ view.html
-   ├─ edit.html
-   └─ js/
-      ├─ common.js
-      ├─ index.js
-      ├─ add.js
-      ├─ view.js
-      └─ edit.js
+mybiz-crud/  
+├─ README.md  
+├─ schema.sql  
+├─ src/  
+│  ├─ server.js  
+│  ├─ db.js  
+│  └─ routes/  
+│     └─ customers.js  
+└─ public/  
+   ├─ css/  
+   │  └─ styles.css  
+   ├─ index.html  
+   ├─ add.html  
+   ├─ view.html  
+   ├─ edit.html  
+   └─ js/  
+      ├─ common.js  
+      ├─ index.js  
+      ├─ add.js  
+      ├─ view.js  
+      └─ edit.js  
 
 ## Prerequisites
 
